@@ -51,4 +51,5 @@ This is a single-page React 19 + Vite app with Tailwind CSS. All state is persis
 
 - Remote: `https://github.com/ocumeuscode/first-app-with-claude-code`
 - Branch: `main`
-- Commit and push after every meaningful change so work is always backed up.
+
+**Commit and push policy (required):** After every meaningful change — completed feature, bug fix, refactor, or config update — stage the relevant files, write a clear descriptive commit message, and push to `origin/main`. Do not accumulate multiple changes across a session without committing. The goal is that the repo always reflects the latest working state so any version can be restored.
